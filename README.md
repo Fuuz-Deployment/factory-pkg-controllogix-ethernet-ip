@@ -5,7 +5,7 @@ simulator (`enip-logix`), which is [Part 1, Factory Sim ControlLogix EtherNet-IP
 
 An Allen-Bradley ControlLogix 5580 on EtherNet/IP: tags, UDTs, program-scoped tags. Read and write a Rockwell PLC both ways. Bootcamp course 5.
 
-The package adds 2 devices, 8 device subscriptions, 4 data flows and 2 screens to your tenant, bound to the device gateway the
+The package adds 2 devices, 5 data flows and 2 screens to your tenant, bound to the device gateway the
 [Factory Simulation Suite](https://marketplace.fuuz.com/apps/factory-simulation-suite) installs and pairs as `sims-gateway`.
 
 ## Install
@@ -17,7 +17,7 @@ The package adds 2 devices, 8 device subscriptions, 4 data flows and 2 screens t
 3. Pair the gateway once: open http://localhost:5990, sign in with your Fuuz email, password and domain, pick your
    tenant, keep the suggested gateway user email and click **Create/Log in user**. It pairs as `sims-gateway`.
 4. Install this package into the same tenant from the Fuuz Marketplace, or import
-   [Plant Sim ControlLogix EtherNet-IP@1.3.1.fuuz](Plant%20Sim%20ControlLogix%20EtherNet-IP@1.3.1.fuuz) from this repo.
+   [Plant Sim ControlLogix EtherNet-IP@1.3.2.fuuz](Plant%20Sim%20ControlLogix%20EtherNet-IP@1.3.2.fuuz) from this repo.
 5. Give yourself the **Plant Simulators** role, then open **ControlLogix Dashboard**. The simulator's own page (from the launch panel) walks
    through the same steps under **Connect to Fuuz**.
 
@@ -26,9 +26,8 @@ The package adds 2 devices, 8 device subscriptions, 4 data flows and 2 screens t
 - Devices: simsLogixL83e, simsLogixL83eSlow
 - Screens: Plant Sim ControlLogix Dashboard, Plant Sim ControlLogix Native
 - Routes: ControlLogix Dashboard, ControlLogix (native)
-- Data flows: simsDeviceDashboard, simsNativeSeed, simsLogixLive, simsLogixRead
+- Data flows: simsDeviceDashboard, simsNativeSeed, simsLogixLive, simsLogixRead, simsLogixSubscriptions
 - Roles: Plant Simulators
-- Device subscriptions: 8
 
-Version 1.3.1. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
+Version 1.3.2. Built in [fuuz-plant-sim](https://github.com/Fuuz-Deployment/fuuz-plant-sim). For development, demos
 and training, not for production use.
