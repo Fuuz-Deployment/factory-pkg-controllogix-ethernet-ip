@@ -11,14 +11,14 @@
       "alt": "Factory Sim ControlLogix EtherNet-IP Package: the Fuuz package for the Allen-Bradley ControlLogix (EtherNet/IP) simulator"
     },
     "description": [
-      "Part 2 of 2. This Fuuz package connects your tenant to the Allen-Bradley ControlLogix (EtherNet/IP) simulator, which is Part 1 (the Factory Sim ControlLogix EtherNet-IP listing) and runs in Docker on your own computer. It adds 2 devices, 8 device subscriptions, 4 data flows and 2 screens, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
+      "Part 2 of 2. This Fuuz package connects your tenant to the Allen-Bradley ControlLogix (EtherNet/IP) simulator, which is Part 1 (the Factory Sim ControlLogix EtherNet-IP listing) and runs in Docker on your own computer. It adds 2 devices, 5 data flows and 2 screens, bound to the device gateway the Factory Simulation Suite installs and pairs as sims-gateway.",
       "The simulator: an Allen-Bradley ControlLogix 5580 on EtherNet/IP: tags, UDTs, program-scoped tags. Use it for read and write a Rockwell PLC both ways. Bootcamp course 5.",
       "Order of install: the Factory Simulation Suite once (installer, launch panel, gateway), then the simulator from the launch panel, pair the gateway with your tenant once, then this package into the same tenant."
     ],
     "highlights": [
       {
         "title": "Ready-made devices on sims-gateway",
-        "body": "2 devices, 8 device subscriptions, 4 data flows and 2 screens, already pointed at the simulator's ports on the suite's device gateway."
+        "body": "2 devices, 5 data flows and 2 screens, already pointed at the simulator's ports on the suite's device gateway."
       },
       {
         "title": "A live dashboard",
@@ -64,7 +64,7 @@
         "image": ""
       },
       {
-        "text": "Install this package (Plant Sim ControlLogix EtherNet-IP@1.3.1.fuuz) into the same tenant.",
+        "text": "Install this package (Plant Sim ControlLogix EtherNet-IP@1.3.2.fuuz) into the same tenant.",
         "image": ""
       },
       {
